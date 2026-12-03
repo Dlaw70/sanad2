@@ -159,7 +159,6 @@ function App() {
         else { setOnboarded(true); notify(t(language, 'actionDone')); }
       }} data-testid="button-onboarding-next">{onboardStep === 0 ? t(language, 'welcomeCta') : onboardStep === 3 ? t(language, 'finish') : t(language, 'next')}</button>
     </div>
-    <footer style={{ textAlign: 'center', fontSize: 10, color: '#81928a', marginTop: 28 }}>{t(language, 'footer')}</footer>
   </main>;
 
   const healthCard = (title: string, value: string, source: string, tone: 'measured' | 'estimate' | 'entered', Icon: typeof Thermometer, detail?: string, bar?: boolean, tech?: string) =>
@@ -282,7 +281,6 @@ function App() {
     {settings.shared && <Card className="p-4" testId="card-location-sharing" style={{ marginTop: 13 }}><div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}><div><strong>{t(language, 'shared')}</strong><div data-testid="status-share-countdown" style={{ fontSize: 12, color: '#73847b' }}>{`${String(Math.floor(shareSeconds / 60)).padStart(2, '0')}:${String(shareSeconds % 60).padStart(2, '0')}`}</div></div><button className="ghost-btn" data-testid="button-stop-share" onClick={() => update('shared', false)}>{t(language, 'stopShare')}</button></div></Card>}
     <button className="ghost-btn" onClick={() => setSheet('saved')} data-testid="button-view-saved-data" style={{ width: '100%', marginTop: 13 }}>{t(language, 'viewSaved')}</button>
     <button onClick={() => setSheet('delete')} data-testid="button-delete-all" style={{ background: 'transparent', color: '#aa3832', border: '1px solid #e7c9c7', width: '100%', minHeight: 48, borderRadius: 16, marginTop: 10 }}>{t(language, 'deleteAll')}</button>
-    <footer style={{ textAlign: 'center', color: '#81928a', fontSize: 10, marginTop: 26 }}>{t(language, 'footer')}</footer>
   </main>;
 
   const renderOilSheet = () => <Sheet language={language} onClose={() => { setSheet('none'); setScenario('none'); }} testId="sheet-oil-flow">

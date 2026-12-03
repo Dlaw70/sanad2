@@ -1,0 +1,36 @@
+:root {
+  --background: 43 34% 96%;
+  --border: 42 24% 89%;
+  --input: 42 24% 89%;
+  --secondary: 38 34% 92%;
+  --muted: 42 25% 93%;
+}
+
+html { background: #e5eee6; }
+html.dark { background: #0b1713; }
+body {
+  background:
+    radial-gradient(ellipse at 12% 5%, rgba(126, 174, 137, .16), transparent 42%),
+    radial-gradient(ellipse at 95% 76%, rgba(202, 167, 91, .13), transparent 39%),
+    #f7f6ef;
+}
+.dark body {
+  background:
+    radial-gradient(ellipse at 12% 5%, rgba(59, 122, 83, .2), transparent 43%),
+    radial-gradient(ellipse at 96% 78%, rgba(166, 128, 57, .08), transparent 40%),
+    #0b1713;
+}
+.app-shell {
+  background:
+    radial-gradient(ellipse at 0% 0%, rgba(126, 174, 137, .2), transparent 38%),
+    radial-gradient(ellipse at 100% 74%, rgba(202, 167, 91, .14), transparent 34%),
+    hsl(var(--background));
+}
+.dark .app-shell {
+  background:
+    radial-gradient(ellipse at 0% 0%, rgba(59, 122, 83, .24), transparent 39%),
+    radial-gradient(ellipse at 100% 78%, rgba(166, 128, 57, .1), transparent 35%),
+    hsl(var(--background));
+}
+.card { border-color: rgba(97, 125, 101, .13); }
+.screen > footer { display: none; }
